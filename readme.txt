@@ -3,7 +3,7 @@ Contributors: iworks
 Tags: woocommerce, purchasing, disable, maintenance, shop
 Requires at least: 6.0
 Tested up to: 6.8
-Requires PHP: 7.4
+Requires PHP: 8.0
 Requires Plugins: woocommerce
 Stable tag: 1.0.0
 License: GPLv3 or later

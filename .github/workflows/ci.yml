@@ -16,9 +16,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Declared minimum from the plugin header (Requires PHP: 7.4) —
-        # EOL for unit tests, but parse errors are still caught here.
-        php: ['7.4', '8.3']
+        # Declared minimum from the plugin header (Requires PHP: 8.0)
+        php: ['8.0', '8.1', '8.2', '8.3']
     steps:
       - uses: actions/checkout@v6
         with:

@@ -75,7 +75,14 @@ function current_user_can( string $capability ): bool {
 	return true;
 }
 
-function get_post_type( int|WP_Post|null $post = null ): string|false {
+/**
+ * WP shim: accepts a post ID, a WP_Post, or null. The union type in the
+ * signature is PHP 8-only and the 7.4 lint job parses this file, so the
+ * accepted types are documented here instead of declared.
+ *
+ * @param int|WP_Post|null $post
+ */
+function get_post_type( $post = null ) {
 	return $GLOBALS['dpfw_test_post_type'] ?? false;
 }
 

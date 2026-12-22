@@ -5,7 +5,7 @@
  * Description:       Disables purchasing site-wide: hides Add to Cart buttons, blocks direct cart/checkout access, and empties the cart.
  * Version:           1.0.0
  * Requires at least: 6.0
- * Requires PHP:      7.4
+ * Requires PHP:      8.0
  * Requires Plugins:  woocommerce
  * Author:            Marcin Pietrzak
  * Author URI:        https://iworks.pl/
