@@ -1,0 +1,12 @@
+{
+	"name": "iworks/disable-purchasing-for-woo",
+	"description": "Disables purchasing site-wide: no cart, no checkout, no orders.",
+	"type": "wordpress-plugin",
+	"license": "GPL-3.0-or-later",
+	"require-dev": {
+		"phpunit/phpunit": "^12"
+	},
+	"config": {
+		"sort-packages": true
+	}
+}

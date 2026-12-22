@@ -1,0 +1,22 @@
+<phpunit
+	bootstrap="tests/bootstrap.php"
+	colors="true"
+	failOnDeprecation="true"
+	failOnWarning="true"
+>
+	<testsuites>
+		<testsuite name="unit">
+			<directory>tests</directory>
+		</testsuite>
+	</testsuites>
+	<source>
+		<include>
+			<directory suffix=".php">.</directory>
+		</include>
+		<exclude>
+			<directory suffix=".php">vendor</directory>
+			<directory suffix=".php">node_modules</directory>
+			<directory suffix=".php">release</directory>
+		</exclude>
+	</source>
+</phpunit>

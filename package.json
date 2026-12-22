@@ -1,0 +1,31 @@
+{
+	"name": "disable-purchasing-for-woo",
+	"title": "Disable Purchasing for Woo",
+	"tagline": "Disables purchasing site-wide: no cart, no checkout, no orders.",
+	"description": "Disables purchasing site-wide: hides Add to Cart buttons, blocks direct cart/checkout access, empties the cart, removes payment gateways, and blocks the WooCommerce REST API.",
+	"version": "1.0.0",
+	"homepage": "https://github.com/iworks/disable-purchasing-for-woo/",
+	"author": [
+		{
+			"name": "Marcin Pietrzak",
+			"email": "marcin@iworks.pl",
+			"uri": "http://iworks.pl/"
+		}
+	],
+	"requires": {
+		"WordPress": "6.0",
+		"PHP": "7.4"
+	},
+	"tested": {
+		"WordPress": "6.8"
+	},
+	"scripts": {
+		"release": "bun run build.ts",
+		"build": "bun run build.ts",
+		"test": "vendor/bin/phpunit"
+	},
+	"devDependencies": {
+		"archiver": "^8"
+	},
+	"license": "GPL-3.0-or-later"
+}

@@ -1,0 +1,39 @@
+# Copyright (C) 2026 Your Name
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Disable Purchasing for Woo 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disable-purchasing-for-woo\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-22T07:45:04+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: disable-purchasing-for-woo\n"
+
+#. Plugin Name of the plugin
+#: disable-purchasing-for-woo.php
+msgid "Disable Purchasing for Woo"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: disable-purchasing-for-woo.php
+msgid "https://example.com/disable-purchasing-for-woo"
+msgstr ""
+
+#. Description of the plugin
+#: disable-purchasing-for-woo.php
+msgid "Disables purchasing site-wide: hides Add to Cart buttons, blocks direct cart/checkout access, and empties the cart."
+msgstr ""
+
+#. Author of the plugin
+#: disable-purchasing-for-woo.php
+msgid "Your Name"
+msgstr ""
+
+#: disable-purchasing-for-woo.php:112
+msgid "Disable Purchasing for Woo is active: purchasing is disabled site-wide."
+msgstr ""
