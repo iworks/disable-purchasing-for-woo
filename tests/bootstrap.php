@@ -113,6 +113,10 @@ function delete_option( string $option ): bool {
 	return true;
 }
 
+function admin_url( string $path = '' ): string {
+	return 'https://example.org/wp-admin/' . $path;
+}
+
 class WP_Post {
 }
 
@@ -130,6 +134,14 @@ function __( string $text, string $domain = 'default' ): string {
 
 function wp_safe_redirect( string $location, int $status = 302 ): void {
 	throw new Dpfw_Test_Redirect_Exception( $location );
+}
+
+class WP_Admin_Bar {
+	public array $nodes = array();
+
+	public function add_node( array $node ): void {
+		$this->nodes[ $node['id'] ] = $node;
+	}
 }
 
 class Dpfw_Test_Redirect_Exception extends Exception {

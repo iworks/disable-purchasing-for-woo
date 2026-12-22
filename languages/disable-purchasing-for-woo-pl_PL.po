@@ -15,27 +15,19 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: disable-purchasing-for-woo.php
+#: includes/admin/class-dpfw-license.php:83
 #: includes/admin/class-dpfw-site-health.php:52
 #: includes/admin/class-dpfw-site-health.php:88
 msgid "Disable Purchasing for Woo"
 msgstr "Disable Purchasing for Woo"
-
-#. Plugin URI of the plugin
-#: disable-purchasing-for-woo.php
-msgid "https://example.com/disable-purchasing-for-woo"
-msgstr ""
 
 #. Description of the plugin
 #: disable-purchasing-for-woo.php
 msgid "Disables purchasing site-wide: hides Add to Cart buttons, blocks direct cart/checkout access, and empties the cart."
 msgstr "Wyłącza możliwość zakupów w całej witrynie: ukrywa przyciski „Dodaj do koszyka”, blokuje bezpośredni dostęp do koszyka i kasy oraz czyści koszyk."
 
-#. Author of the plugin
-#: disable-purchasing-for-woo.php
-msgid "Your Name"
-msgstr ""
-
-#: includes/admin/class-dpfw-admin.php:47
+#: includes/admin/class-dpfw-admin.php:53
+#: includes/admin/class-dpfw-admin.php:61
 msgid "Disable Purchasing for Woo is active: purchasing is disabled site-wide."
 msgstr "Wtyczka Disable Purchasing for Woo jest włączona: zakupy są wyłączone w całej witrynie."
 
@@ -81,3 +73,18 @@ msgstr "Produkty możliwe do kupienia"
 #: includes/admin/class-dpfw-site-health.php:105
 msgid "WooCommerce REST API blocked"
 msgstr "API REST WooCommerce zablokowane"
+
+#. Author of the plugin
+#: disable-purchasing-for-woo.php
+msgid "Marcin Pietrzak"
+msgstr "Marcin Pietrzak"
+
+#. Plugin URI of the plugin
+#: disable-purchasing-for-woo.php
+msgid "https://premium.iworks.pl/product/wylaczenie-sprzedawania-w-woo/"
+msgstr ""
+
+#. Author URI of the plugin
+#: disable-purchasing-for-woo.php
+msgid "https://iworks.pl/"
+msgstr ""

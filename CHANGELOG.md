@@ -23,6 +23,7 @@ Initial release. Not yet tagged.
 - Reviews and ratings are forced off. Review tabs and forms are hidden.
 - Products keep their price and `InStock` structured data for search engines.
 - Admins and shop managers keep the ability to create orders manually.
+- Admin bar shows a cart icon with a red badge instead of an admin notice.
 - Polish (pl_PL) translation.
 - Bun release pipeline with zip verification and index.php guards.
 - PHPUnit test suite (32 tests) and a GitHub Actions CI pipeline.

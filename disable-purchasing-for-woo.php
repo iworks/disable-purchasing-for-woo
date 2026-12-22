@@ -1,13 +1,14 @@
 <?php
 /**
  * Plugin Name:       Disable Purchasing for Woo
- * Plugin URI:        https://example.com/disable-purchasing-for-woo
+ * Plugin URI:        https://premium.iworks.pl/product/wylaczenie-sprzedawania-w-woo/
  * Description:       Disables purchasing site-wide: hides Add to Cart buttons, blocks direct cart/checkout access, and empties the cart.
  * Version:           1.0.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
- * Author:            Your Name
+ * Author:            Marcin Pietrzak
+ * Author URI:        https://iworks.pl/
  * License:           GPL-3.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:       disable-purchasing-for-woo

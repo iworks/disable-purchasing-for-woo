@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Your Name
+# Copyright (C) 2026 Marcin Pietrzak
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
@@ -9,13 +9,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-22T08:03:28+00:00\n"
+"POT-Creation-Date: 2026-12-22T09:49:28+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: disable-purchasing-for-woo\n"
 
 #. Plugin Name of the plugin
 #: disable-purchasing-for-woo.php
+#: includes/admin/class-dpfw-license.php:83
 #: includes/admin/class-dpfw-site-health.php:52
 #: includes/admin/class-dpfw-site-health.php:88
 msgid "Disable Purchasing for Woo"
@@ -23,7 +24,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: disable-purchasing-for-woo.php
-msgid "https://example.com/disable-purchasing-for-woo"
+msgid "https://premium.iworks.pl/product/wylaczenie-sprzedawania-w-woo/"
 msgstr ""
 
 #. Description of the plugin
@@ -33,10 +34,16 @@ msgstr ""
 
 #. Author of the plugin
 #: disable-purchasing-for-woo.php
-msgid "Your Name"
+msgid "Marcin Pietrzak"
 msgstr ""
 
-#: includes/admin/class-dpfw-admin.php:47
+#. Author URI of the plugin
+#: disable-purchasing-for-woo.php
+msgid "https://iworks.pl/"
+msgstr ""
+
+#: includes/admin/class-dpfw-admin.php:53
+#: includes/admin/class-dpfw-admin.php:61
 msgid "Disable Purchasing for Woo is active: purchasing is disabled site-wide."
 msgstr ""
 

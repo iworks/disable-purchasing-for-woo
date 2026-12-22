@@ -58,8 +58,34 @@ async function walk(dir: string, root = dir): Promise<string[]> {
 	return out;
 }
 
+const GUARD = `<?php\n// Silence is golden.\n`;
+
 /**
- * Stage release/<slug>/, verify hygiene.
+ * Placeholder replacements applied to staged text files (mirrors the
+ * omnibus build): dev URLs become production URLs in every release.
+ */
+function replacements(): Array<[RegExp, string]> {
+	return [
+		// Dev license server URL is replaced with the production server
+		// in every release (with or without a trailing slash).
+		[/https:\/\/wordpress\.test\/?/g, "https://premium.iworks.pl/"],
+	];
+}
+
+/** Extensions whose staged files receive placeholder replacements. */
+const replaceableExtensions = new Set([
+	".php",
+	".js",
+	".css",
+	".txt",
+	".json",
+	".html",
+	".pot",
+	".po",
+]);
+
+/**
+ * Stage release/<slug>/, run placeholder replacement, verify hygiene.
  */
 async function stage(): Promise<string> {
 	const stageDir = path.join("release", pkg.name);
@@ -72,7 +98,16 @@ async function stage(): Promise<string> {
 	for (const file of files) {
 		const dest = path.join(stageDir, file);
 		await fs.mkdir(path.dirname(dest), { recursive: true });
-		await fs.copyFile(file, dest);
+		const ext = path.extname(file).toLowerCase();
+		if (replaceableExtensions.has(ext)) {
+			let content = await fs.readFile(file, "utf8");
+			for (const [pattern, value] of replacements()) {
+				content = content.replace(pattern, value);
+			}
+			await fs.writeFile(dest, content);
+		} else {
+			await fs.copyFile(file, dest);
+		}
 	}
 
 	// Verify: no excluded files may reach the release (fail the build on a leak).
@@ -82,11 +117,19 @@ async function stage(): Promise<string> {
 	if (leaked.length > 0) {
 		throw new Error(`forbidden files in release: ${leaked.join(", ")}`);
 	}
+	// Verify: the dev license URL must never reach the release.
+	for (const file of await walk(stageDir, stageDir)) {
+		if (path.extname(file).toLowerCase() === ".mo") {
+			continue; // binary
+		}
+		const content = await fs.readFile(path.join(stageDir, file), "utf8");
+		if (content.includes("wordpress.test")) {
+			throw new Error(`dev license URL leaked into release: ${file}`);
+		}
+	}
 	console.log(`stage: ${stageDir} (${files.length} files)`);
 	return stageDir;
 }
-
-const GUARD = `<?php\n// Silence is golden.\n`;
 
 /**
  * Recursively collect every directory under dir (including dir itself).

@@ -22,8 +22,12 @@ final class DPFW_License {
 
 	/**
 	 * License server base URL.
+	 *
+	 * The dev placeholder host is replaced with the production server
+	 * (premium.iworks.pl) during the release build; see the
+	 * replacements() step in build.ts.
 	 */
-	private const UPDATE_URL = 'https://premium.iworks.pl';
+	private const UPDATE_URL = 'https://wordpress.test';
 
 	/**
 	 * Wire hooks.
