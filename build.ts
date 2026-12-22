@@ -20,6 +20,8 @@ const excludes = [
 	/(?:^|\/)\.git(?:\/|$)/,
 	/(?:^|\/)\.github(?:\/|$)/,
 	/^\.editorconfig$/,
+	/^\.gitignore$/,
+	/^\.gitattributes$/,
 	/(?:^|\/)node_modules\//,
 	/^release\//,
 	/^tests?\//,

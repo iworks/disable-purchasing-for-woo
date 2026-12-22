@@ -10,7 +10,7 @@
  * @package DisablePurchasingForWoo
  */
 
-define( 'ABSPATH', __DIR__ . '/' );
+define( 'ABSPATH', __DIR__ . '/../' );
 
 /** Tracks registered filters/actions: name => [ priority => callable ]. */
 $GLOBALS['dpfw_test_filters'] = array();
@@ -74,6 +74,13 @@ function current_user_can( string $capability ): bool {
 
 function get_post_type( int|WP_Post|null $post = null ): string|false {
 	return $GLOBALS['dpfw_test_post_type'] ?? false;
+}
+
+function plugin_dir_path( string $file ): string {
+	return rtrim( dirname( $file ), '/\\' ) . '/';
+}
+
+class WP_Post {
 }
 
 function esc_html( string $text ): string {

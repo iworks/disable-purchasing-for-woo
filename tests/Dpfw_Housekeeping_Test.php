@@ -14,8 +14,8 @@ final class Dpfw_Housekeeping_Test extends Dpfw_Test_Case {
 
 	public function test_cart_widget_is_unregistered(): void {
 		$GLOBALS['dpfw_test_widgets'] = array();
-		$instance                     = $this->fresh_instance();
-		$instance->unregister_cart_widget();
+		$cart                         = new DPFW_Cart();
+		$cart->unregister_cart_widget();
 		$this->assertContains( 'WC_Widget_Cart', $GLOBALS['dpfw_test_widgets'] );
 	}
 
@@ -25,8 +25,8 @@ final class Dpfw_Housekeeping_Test extends Dpfw_Test_Case {
 			'dequeued'   => array(),
 			'deregister' => array(),
 		);
-		$instance                     = $this->fresh_instance();
-		$instance->dequeue_cart_scripts();
+		$cart = new DPFW_Cart();
+		$cart->dequeue_cart_scripts();
 		$this->assertContains( 'wc-cart-fragments', $GLOBALS['dpfw_test_scripts']['dequeued'] );
 		$this->assertContains( 'wc-cart-fragments', $GLOBALS['dpfw_test_scripts']['deregister'] );
 	}
