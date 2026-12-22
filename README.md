@@ -20,6 +20,7 @@ The plugin closes every path from visitor to order:
 | REST API | All WooCommerce REST routes (`wc/*`) return 404. |
 | Reviews | Reviews and ratings are forced off. Reviews tabs and forms are hidden. |
 | SEO | Products keep their price and `InStock` structured data. |
+| Updates | License-gated updates via the iWorks License Gate client (`includes/iworks/`). |
 
 Admins and shop managers keep full control. Manual order creation in
 wp-admin works as usual.

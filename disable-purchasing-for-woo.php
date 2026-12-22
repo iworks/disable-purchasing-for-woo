@@ -32,6 +32,8 @@ require_once DISABLE_PURCHASING_FOR_WOO_DIR . 'includes/frontend/class-dpfw-revi
 require_once DISABLE_PURCHASING_FOR_WOO_DIR . 'includes/frontend/class-dpfw-schema.php';
 require_once DISABLE_PURCHASING_FOR_WOO_DIR . 'includes/api/class-dpfw-rest.php';
 require_once DISABLE_PURCHASING_FOR_WOO_DIR . 'includes/admin/class-dpfw-admin.php';
+require_once DISABLE_PURCHASING_FOR_WOO_DIR . 'includes/admin/class-dpfw-site-health.php';
+require_once DISABLE_PURCHASING_FOR_WOO_DIR . 'includes/admin/class-dpfw-license.php';
 
 /**
  * Main plugin bootstrap. Instantiates every component, each of which
@@ -70,6 +72,8 @@ final class Disable_Purchasing_For_Woo {
 		new DPFW_Reviews();
 		new DPFW_Schema();
 		new DPFW_Admin();
+		new DPFW_Site_Health();
+		new DPFW_License();
 	}
 
 	private function __clone() {}

@@ -25,6 +25,9 @@ $GLOBALS['dpfw_test_scripts'] = array(
 /** Tracks unregistered widgets. */
 $GLOBALS['dpfw_test_widgets'] = array();
 
+/** Option store. */
+$GLOBALS['dpfw_test_options'] = array();
+
 function add_filter( string $hook, callable $callback, int $priority = 10, int $args = 1 ): bool {
 	$GLOBALS['dpfw_test_filters'][ $hook ][ $priority ][] = $callback;
 	return true;
@@ -80,6 +83,36 @@ function plugin_dir_path( string $file ): string {
 	return rtrim( dirname( $file ), '/\\' ) . '/';
 }
 
+function sanitize_key( string $key ): string {
+	return preg_replace( '/[^a-z0-9_\-]/', '', strtolower( $key ) );
+}
+
+function sanitize_text_field( string $str ): string {
+	return trim( $str );
+}
+
+function esc_url_raw( string $url ): string {
+	return $url;
+}
+
+function untrailingslashit( string $value ): string {
+	return rtrim( $value, '/\\' );
+}
+
+function get_option( string $option, mixed $default = false ): mixed {
+	return $GLOBALS['dpfw_test_options'][ $option ] ?? $default;
+}
+
+function update_option( string $option, mixed $value, bool $autoload = true ): bool {
+	$GLOBALS['dpfw_test_options'][ $option ] = $value;
+	return true;
+}
+
+function delete_option( string $option ): bool {
+	unset( $GLOBALS['dpfw_test_options'][ $option ] );
+	return true;
+}
+
 class WP_Post {
 }
 
@@ -88,6 +121,10 @@ function esc_html( string $text ): string {
 }
 
 function esc_html__( string $text, string $domain = 'default' ): string {
+	return $text;
+}
+
+function __( string $text, string $domain = 'default' ): string {
 	return $text;
 }
 

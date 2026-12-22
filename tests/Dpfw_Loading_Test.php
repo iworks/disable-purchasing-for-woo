@@ -23,6 +23,8 @@ final class Dpfw_Loading_Test extends Dpfw_Test_Case {
 			'frontend schema'     => array( 'frontend/class-dpfw-schema.php', 'DPFW_Schema' ),
 			'api rest'            => array( 'api/class-dpfw-rest.php', 'DPFW_Rest' ),
 			'admin'               => array( 'admin/class-dpfw-admin.php', 'DPFW_Admin' ),
+			'license gate'        => array( 'admin/class-dpfw-license.php', 'DPFW_License' ),
+			'iworks client'       => array( 'iworks/class-iworks-license-gate-client.php', 'iworks_license_gate_client' ),
 		);
 	}
 
